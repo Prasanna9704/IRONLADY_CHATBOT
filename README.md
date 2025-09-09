@@ -13,8 +13,8 @@ This project is a simple FAQ chatbot built to answer common questions about Iron
 **How to Run the Code**
 
 1. Clone the repository:
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/Prasanna9704/IRONLADY_CHATBOT.git
+cd IRONLADY_CHATBOT
 
 2. Install dependencies:
 pip install -r requirements.txt
